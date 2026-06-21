@@ -1,0 +1,11 @@
+Claim ID,Asset Type,Est. Value (£),Settlement Type,Location,Carbon Category
+C001,Petrol Car (2.0L),12500,Write-off,"London, SE1",HIGH
+C002,Electric Vehicle,18200,Write-off,Manchester,LOW
+C003,Gas Boiler (24kW),3400,Repair,Bristol,HIGH
+C004,Heat Pump,5100,Replace,Edinburgh,LOW
+C005,Commercial Property,220000,Rebuild,Leeds,MEDIUM
+C006,Diesel Van,9800,Repair,Birmingham,HIGH
+C007,Solar Panel Array,14000,Replace,Exeter,LOW
+C008,Oil-fired Boiler,2900,Repair,Cardiff,HIGH
+C009,Hybrid Car (1.5L),15600,Write-off,Glasgow,MEDIUM
+C010,Office HVAC (gas),38000,Repair,"London, EC2",HIGH

@@ -1,0 +1,16 @@
+{
+  "name": "greenclaim-api",
+  "version": "1.0.0",
+  "description": "Carbon Triage System for insurance claims — scoring engine + AI explanations",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test/engine.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
